@@ -1,0 +1,3 @@
+Welcome to the public-health-app wiki!
+
+The organization logo was generated with the prompt "Generate a square shaped logo which would look good in small size as well. It is for a hackathon project which was organized by the Special Competitive Studies Project and had tracks by the National Drone Association, OpenAI, Anthropic, and Meta. The team was called Outbreak Ops and we developed a comprehensive public health monitoring and analysis system built with FastAPI, LangGraph agents, and MCP (Model Context Protocol) servers. It is able to come up with strategies based on the data analysis and then develop policies based on the chosen strategies. The app has also a user facing side informing the public about the strategy and policies."
